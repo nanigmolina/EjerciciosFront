@@ -1,0 +1,123 @@
+body { 
+    background-color: rgb(253, 117, 5);
+}
+h1 {
+  color: rgb(6, 71, 133);
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 20px;
+  padding: 10px;
+}
+p {
+    color :rgb(156, 238, 24);
+    font-size: 18px;
+    padding: 10px;
+    
+}
+#Subtitulo{
+     font-family: "Story Script", sans-serif;
+}
+#Border{ 
+    border: 1px solid lightgray;
+    font-family: "Story Script", sans-serif;
+    
+}
+
+#button {
+    background-color: rgb(13, 151, 13);
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    width: 100px;
+    margin: 10px 0;
+    border: none; 
+
+}
+/* Aplica estilo solo a inputs */
+input {
+  margin: 5px 0;        /* margen superior e inferior */
+  padding: 8px;         /* espacio interno */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: "Story Script", sans-serif;
+
+}
+textarea {
+  width: 300px;
+  height: 100px;
+}
+
+footer {
+  background-color: #333;   /* color de fondo */
+  color: #fff;             /* color del texto */
+  padding: 20px;           /* espacio interno */
+  text-align: center;      /* centrar texto */
+}
+
+#header {
+  background-color: #222;  /* color de fondo */
+  color: #fff;            /* color del texto */
+  padding: 50px;             /* espacio interno */
+  text-align: center;        /* centrar texto */
+}
+
+/* Estilo del nav */
+nav {
+  background-color: #c24242; /* color de fondo */
+  color: #fff; /* color del texto */
+  padding: 10px;
+}
+nav ul{
+  list-style: none;
+
+}
+
+nav li{
+  padding: 10px;
+  display: inline-block;
+}
+
+/* móviles grandes / pequeños tablets (>= 480px) */
+@media (min-width: 480px) {
+  body {
+    background-color: #316c88;
+  }
+}
+
+/* tablets / pantallas medianas (>= 768px) */
+@media (min-width: 768px) {
+  body {
+    background-color: #7fbe36;
+  }
+}
+
+/* escritorios / pantallas grandes (>= 1024px) */
+@media (min-width: 500px) {
+  body {
+    background-color: rgb(253, 117, 5);
+  }
+}
+
+/* ejemplo opcional: pantallas extra grandes (>= 1440px) */
+@media (min-width: 1200px) {
+  body {
+    background-color: #53539b;
+  }
+}
+
+
+
+/*
+Ejercicios CSS <3
+jercicio 8: Nav menu
+
+Plus: Ocultar el submenu (ul dentro del li) con display: none;
+
+
+Ejercicio 9: Diseño responsive - Media queries
+Agregar media queries para que el color de fondo del body tenga un color diferente en distintas pantallas. 
+Ejemplos: @media screen and (min-width: 768px) {}
+@media screen and (min-width: 1280px) {}
+Documentación CSS en: https://www.w3schools.com/css/default.asp
+Documentación Fonts: https://www.w3schools.com/css/css_font_google.asp 
+Práctica y ejercicios online: https://www.w3schools.com/css/exercise.asp
+

@@ -1,0 +1,185 @@
+/* Ejercicio 1: Filas por defecto */
+
+.flex-container{
+    display: flex;
+}
+/* Ejercicio 2: Columna */
+.flex-container2{
+    display: flex;
+    flex-direction: column;
+    
+}
+/* Ejercicio 3: Columna inversa  */
+.flex-container3{
+    display: flex;
+    flex-direction: column-reverse;
+}
+/*Ejercicio 4: Fila inversa */
+.flex-container4{
+    display: flex;
+    flex-direction: row-reverse;
+}
+/* Ejercicio 5: Cambia flex-direction en dispositivos grandes */
+
+#large{
+ @media (min-width: 768px) {
+  
+    display: flex;
+    flex-direction: row; /* en pantallas grandes */
+  }
+}
+
+/*Ejercicio 6: Cambia flex-direction en pantallas pequeñas*/
+
+.containersmall{
+ @media (max-width: 500px) {
+  
+    display: flex;
+    flex-direction: row-reverse; /* en pantallas grandes */
+  }
+}
+
+  /* Ejercicio 7: Justificar contenido centrado*/
+  .container7{
+    display: flex;
+    justify-content: center;
+  }
+
+  /*Ejercicio 8: Distribuir espacio uniformemente*/
+  .container8{
+    display: flex;
+    justify-content: space-around;
+  }
+/*Ejercicio 9: Distribuir espacio entre items*/
+.conteiner9{
+    display: flex;
+    justify-content: space-between;
+}
+/*Ejercicio10:Flex en pantallas pequeñas y grandes*/
+.container10{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+height: 400px;
+border: 2px solid #333;
+background-color: blue;
+
+
+@media (max-width: 400px) {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: first center;
+background-color: salmon;
+
+.item{
+  background-color: aqua;
+}
+  }
+}
+/*Ejercicio 11:Cambia el color de fondo en pantallas grandes*/
+.container11{
+.item{
+background-color: blue;
+
+
+@media (max-width: 800px) {
+
+  background-color: rgb(205, 226, 17);
+    
+  }
+}
+}
+
+/*Ejercicio 12: Cambiar tamaño de texto en pantallas pequeñas*/
+.container12{
+.item{  
+font-size: 24px;
+@media (max-width: 500px) {
+  font-size: 12px;
+}
+}
+}
+/*Ejercicio 13: Cambiar padding en pantallas grandes*/
+.container13{
+.item{      
+padding: 20px;
+@media (min-width: 800px) {
+  padding: 5px;
+}
+}
+}
+/*Ejercicio 14: Cambiar color de texto en pantallas pequeñas*/
+.container14{
+.item{  
+color: black;
+@media (max-width: 600px) {
+  color: white;
+}
+}
+}
+/*Ejercicio 15: Cambiar dirección de flex en pantallas medianas*/
+.container15{
+display: flex;  
+flex-direction: row;
+@media (min-width: 500px) and (max-width: 800px) {
+  flex-direction: column;
+}
+}
+/*Ejercicio 16: Cambiar dirección de flex, color de fondo y tamaño de fuente en un rango (min y width) que elijas*/
+.container16{
+display: flex;
+flex-direction: row;
+background-color: lightgrey;
+font-size: 20px;
+@media (min-width: 700px) and (max-width: 900px) {
+  flex-direction: column;
+  background-color: coral;
+  font-size: 12px;
+}
+}
+/*Ejercicio 17: Cambiar la navegación usando flexbox para que los links
+        (a) esten posisionados horizontalmente al final (end).
+        <br />Agregar un color de fondo a la navegación (contenedor navigation)
+        <br />
+        Quitar bullets y subrayado de links usando: <br />list-style: none;
+        text-decoration: none;
+        <br />
+        En mobile: <br />
+        posicionar verticalmente (column)
+
+        <br />
+        Plus: Agregar una pseudo clase (hover) sobre los (a) para cambiar el color de
+        fondo al pasar el mouse por arriba. <a href="https://developer.mozilla.org/es/docs/Web/CSS/:hover">Ver: Hover</a>
+      </h3>*/
+.navigation{
+  display: flex;
+  justify-content: flex-end;
+  background-color: lightblue;
+  list-style: none;
+  text-decoration: none;
+  padding: 10px;
+  margin: 0;
+  }
+  .navigation a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+  }   
+  .navigation a:hover{
+    background-color: yellow;
+  }
+  @media (max-width: 600px) {
+    .navigation{
+      flex-direction: column;
+      align-items: center;
+    }
+    .navigation a{
+      margin: 5px 0;
+    }
+  }
+  
+
+
